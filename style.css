@@ -14,10 +14,20 @@ div {
 #imageContainer img {
   width: 400px;
   border-radius: 10px;
+  animation-name: fadeIn;
+  animation-duration: 1s;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
 }
 
 #choicesContainer {
   border: 1px dotted gray;
-  padding: 10px;
+  padding: 10px;=
 }
-

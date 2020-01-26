@@ -47,6 +47,7 @@ function updateDisplay() {
   for(let item of choices) {
     let li = document.createElement("li");
     let a = document.createElement("a");
+    a.href = "javascript:void(0);";
     a.innerHTML = item.text;
     a.onclick = () => {
       currentScene = item.target;
