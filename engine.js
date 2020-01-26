@@ -22,18 +22,38 @@ function setupInteraction(text) {
 }
 
 function updateDisplay() {
+  console.log('Updating display for scene:', currentScene);
+  
   let {imageUrl, caption, choices} = startScene(currentScene);
   
   
+  console.log('imageUrl:', imageUrl);
+  console.log('caption:', caption);
+  console.log('choices:', choices);
+  
   /* global imageContainer */
   imageContainer.innerHTML = "";
+  let img = document.createElement("img");
+  img.src = imageUrl;
+  imageContainer.appendChild(img);
   
+  /* global captionContainer */
+  captionContainer.innerHTML = caption;
   
-  
-  console.log('caption: ')
+  /* global choicesContainer */
+  choicesContainer.innerHTML = "";
+  let ul = document.createElement("ul");
   
   for(let item of choices) {
-    console.log('choice item:', item);
+    let li = document.createElement("li");
+    let a = document.createElement("a");
+    a.innerHTML = item.text;
+    a.onclick = () => {
+      currentScene = item.target;
+      updateDisplay();
+    }
+    li.appendChild(a);
+    ul.appendChild(li);
   }
 }
 
@@ -51,6 +71,10 @@ function startStory(text) {
 
 function startScene(sceneName) {
   let scene = story.Scenes[sceneName];
+  
+  if(scene.Choices == undefined) {
+    scene.Choices = [];
+  }
   
   return {
     imageUrl: scene.ImageUrl,

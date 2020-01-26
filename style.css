@@ -3,3 +3,13 @@ div {
   padding: 1ex;
   border: thin dotted pink;
 }
+
+#titleContainer {
+  font-family: fantasy;
+}
+
+#imageContainer img {
+  width: 400px;
+  border-radius: 10px;
+}
+

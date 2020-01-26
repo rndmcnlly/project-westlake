@@ -1,11 +1,10 @@
 Title: My, My, Little Duckling
-Start: sand
+Start: Sand
 
 Scenes:
 
   Sand:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160720.jpg?v=1580066666074
-  
   Grass:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160732.jpg?v=1580066651256
   
