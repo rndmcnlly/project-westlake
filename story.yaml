@@ -6,9 +6,9 @@ Scenes:
   Sand:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160720.jpg?v=1580066666074
     Caption: >
-      My, my, little ducking. How did you get into the sand?
+      My, my, little ducking. Are you still playing in the sand?
       <br/><br/>
-      Across the sand, across the grass, and across the path there is small lake. <i>Can you find the way?</i>
+      Beyond the sand, across the grass, and over the path there is small lake. <i>Can you find the way?</i>
       
     Choices:
       - Text: Waddle around in the sand for a while.
@@ -18,31 +18,64 @@ Scenes:
 
   Grass:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160732.jpg?v=1580066651256
-    Caption: Green grass rises up past your duck knees. Is that a path up ahead?
+    Caption: >
+      Green grass rises up past your duck knees. Is that a path up ahead? You hear children playing on the play structure nearby, but they don't seem to notice you.
     
     Choices:
-      - Text: Waddle forward confidently.
+      - Text: Waddle forward confidently across the grass.
         Target: Path
   
   Path:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160751.jpg?v=1580066645207
     Caption: >
-      
+      Strollers pass occassionally. Ahead you can hear the quiet slosh of waves on the shore. You aren't the only one trying to use this path. They say you should always check both ways before crossing. The way looked clear, but situations can change quickly for a duck your size.
+    Choices:
+      - Text: Check to the left.
+        Target: Left
+      - Text: Check to the right.
+        Target: Right
+      - Text: Waddle over the path.
   
   Left:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_161134.jpg?v=1580066668806
+    Caption: Nobody this way.
+    Choices:
+     - Text: Prepare to cross the path.
+       Target: Path
+       
     
   Right:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_161143.jpg?v=1580066642072
+    Caption: The way is clear.
+    Choices:
+     - Text: Proceed safely.
+       Target: Path
   
   Shore:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160802.jpg?v=1580066644604
+    Caption: >
+      TODO-- text about the shore
+    Choices:
+      - Text: Check if anyone else (any ducks, that is) is getting in.
+        Target: Adjacent
     
   Adjacent:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_161210.jpg?v=1580066636673
+    Caption: >
+      Nope, it's just you.
+    Choices:
+       - Text: Gaze back into the water.
+         Target: Short.
 
   Entrance:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160813.jpg?v=1580066631119
+    Caption: >
+      You've been out of the water most of the day.
+      The excitement of slipping back in causes you to ruffle
+      your feathers a bit before finally plopping in!
+    
+    Choices:
+      - Text: Kes
   
   Distance:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_161233.jpg?v=1580066662199
