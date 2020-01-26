@@ -3,8 +3,7 @@ div {
 }
 
 #storyContainer {
-  max-width: 400px;
-  
+  width: 400px;
   margin-left: auto;
   margin-right: auto;
 }
@@ -19,7 +18,7 @@ div {
 }
 
 #imageContainer img {
-  width: 400px;
+  width: 100%;
   border-radius: 10px;
   animation-name: fadeIn;
   animation-duration: 1s;
