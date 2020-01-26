@@ -35,6 +35,7 @@ Scenes:
       - Text: Check to the right.
         Target: Right
       - Text: Waddle over the path.
+        Target: Shore
   
   Left:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_161134.jpg?v=1580066668806
@@ -58,6 +59,8 @@ Scenes:
     Choices:
       - Text: Check if anyone else (any ducks, that is) is getting in.
         Target: Adjacent
+      - Text: "Hop down to the water's edge."
+        Target: Entrance
     
   Adjacent:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_161210.jpg?v=1580066636673
@@ -65,7 +68,7 @@ Scenes:
       Nope, it's just you.
     Choices:
        - Text: Gaze back into the water.
-         Target: Short.
+         Target: Shore
 
   Entrance:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160813.jpg?v=1580066631119
@@ -75,10 +78,21 @@ Scenes:
       your feathers a bit before finally plopping in!
     
     Choices:
-      - Text: Kes
+      - Text: Kersploosh!
+        Target: Distance
   
   Distance:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_161233.jpg?v=1580066662199
+    Caption: >
+      Off in the distance you see many other birds: more ducks, some coots, and maybe, maybe a heron? Or is that a stork, you can never remember. Turtles and human children, they are nearby too.
+      
+    Choices:
+      - Text: Paddle around as the afternoon stretches on.
+        Target: Later
     
   Later:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160923.jpg?v=1580066669611
+    Caption: >
+      TODO-- later text
+      
+    Choices: [] # The end.

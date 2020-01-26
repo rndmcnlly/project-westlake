@@ -50,6 +50,7 @@ function updateDisplay() {
     a.href = "javascript:void(0);";
     a.innerHTML = item.text;
     a.onclick = () => {
+      console.log('Heading from ', currentScene, 'to', item.target);
       currentScene = item.target;
       updateDisplay();
     }
