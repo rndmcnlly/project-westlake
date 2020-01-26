@@ -6,7 +6,13 @@ fetch(worldSpecName).then( response => {
   console.log(text);
 });
 
+
+let story;
+
 function makeStory(text) {
+  story = jsyaml.load(text);
+  
+  
   return {
     title: 'title text',
     initialScene: 'start',

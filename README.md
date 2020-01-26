@@ -19,5 +19,7 @@ A  duckling must get back into the pond. The cautious attitude of the duckling i
 
 Here is the overall layout of the story (it may not perfectly reflect the structure of the playable story, but it is close):
 
+![annotated image of the park from Google Maps showing major plot points and their connectivity](https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2Fdesign.png?v=1580066758994)
 
-The scenario is based on Westlake Park
+
+The scenario is based on the real-world location [Westlate Park](http://www.cityofsantacruz.com/government/city-departments/parks-recreation/parks-beaches-open-spaces/parks/westlake-park) ([3D aerial view in Google Maps](https://www.google.com/maps/@36.9765235,-122.0449898,68a,35y,180h,39.54t/data=!3m1!1e3)), however the imagery comes from January, a season in which no actual ducklings are present at the park.
