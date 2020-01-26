@@ -9,10 +9,27 @@ fetch(worldSpecName).then( response => {
 let currentScene;
 
 function setupInteraction(text) {
-  let {title, initialScene} = startStory(text);
+  console.clear();
   
-  console.log('title:', title);
-  console.log('initialScene:', initialScene);
+  let story = startStory(text);
+  
+  if(story === undefined) {
+    console.error('The startStory returned undefined value!')
+  }
+  
+  let {title, initialScene} = story;
+  
+  if(title === undefined) {
+    console.error('Story had no title!');
+  } else {
+    console.log('title:', title);
+  }
+  
+  if(initialScene === undefined) {
+    console.error('Story had no initialScene!');
+  } else {
+    console.log('initialScene:', initialScene);
+  }
   
   /* global titleContainer */
   titleContainer.innerText = title;
@@ -24,12 +41,30 @@ function setupInteraction(text) {
 function updateDisplay() {
   console.log('Updating display for scene:', currentScene);
   
-  let {imageUrl, caption, choices} = startScene(currentScene);
+  let sceneObj = startScene(currentScene);
+  if(sceneObj === undefined) {
+    console.error('The startScene function returned an undefined value for ', sceneObj);
+  }
   
+  let {imageUrl, caption, choices} = sceneObj;
   
-  console.log('imageUrl:', imageUrl);
-  console.log('caption:', caption);
-  console.log('choices:', choices);
+  if(imageUrl === undefined) {
+    console.error('Scene had no imageUrl');
+  } else {
+    console.log('imageUrl:', imageUrl);
+  }
+  
+  if(caption === undefined) {
+    console.error('Scene had no caption!');
+  } else {
+    console.log('caption:', caption);
+  }
+  
+  if(choices === undefined) {
+    console.error('Scene had no choices! (If you want to indicate an ending scene, return an empty array, [], as the choices.)');
+  } else {
+    console.log('choices:', choices);
+  }
   
   /* global imageContainer */
   imageContainer.innerHTML = "";
@@ -48,9 +83,19 @@ function updateDisplay() {
     let li = document.createElement("li");
     let a = document.createElement("a");
     a.href = "javascript:void(0);";
+    let {text, target} = item;
+    
+    if(text === undefined) {
+      console.error('Choice ', item, 'had no text!');
+    }
+    
+    if(target === undefined) {
+      console.error('Choice ', item, 'had no target!');
+    }
+    
     a.innerHTML = item.text;
     a.onclick = () => {
-      console.log('Heading from ', currentScene, 'to', item.target);
+      console.log('Moving from ', currentScene, 'to', item.target);
       currentScene = item.target;
       updateDisplay();
     }

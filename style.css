@@ -37,3 +37,7 @@ div {
   border: 1px dotted gray;
   padding: 10px;=
 }
+
+#toolsContainer {
+  opacity: 20%;
+}
