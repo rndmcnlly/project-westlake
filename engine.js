@@ -1,4 +1,23 @@
 let worldSpecName = document.currentScript.dataset.world;
+let persistenceKey = 'lastScene';
+let currentScene;
+
+if(window.self != window.top) {
+  /* global toolsContainer persistenceCheckbox */
+  toolsContainer.style.visibility = 'visible';
+  
+  if (sessionStorage[persistenceKey]) {
+    persistenceCheckbox.checked = true;
+  }
+  
+  persistenceCheckbox.onchange = () => {
+    if (persistenceCheckbox.checked) {
+      sessionStorage.setItem(persistenceKey, currentScene);
+    } else {
+      sessionStorage.removeItem(persistenceKey);
+    }
+  }
+}
 
 fetch(worldSpecName).then( response => {
   return response.text();
@@ -6,7 +25,6 @@ fetch(worldSpecName).then( response => {
   setupInteraction(text);
 });
 
-let currentScene;
 
 function setupInteraction(text) {
   console.clear();
@@ -34,6 +52,10 @@ function setupInteraction(text) {
   /* global titleContainer */
   titleContainer.innerText = title;
   
+  if(sessionStorage.getItem(persistenceKey)) {
+    currentScene = sessionStorage.getItem(persistenceKey);
+    console.log('Restoring scene', currentScene, 'because you asked for state to be persisted.')
+  }
   currentScene = initialScene;
   updateDisplay();
 }

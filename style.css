@@ -39,5 +39,6 @@ div {
 }
 
 #toolsContainer {
+  visibility: hidden;
   opacity: 20%;
 }
