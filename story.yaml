@@ -13,7 +13,7 @@ Scenes:
     Choices:
       - Text: Waddle around in the sand for a while.
         Target: Sand
-      - Text: Cross the sand and hop up the rim.
+      - Text: Cross the sand and hop up on the rim.
         Target: Grass
 
   Grass:
@@ -49,13 +49,13 @@ Scenes:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_161143.jpg?v=1580066642072
     Caption: The way is clear.
     Choices:
-     - Text: Proceed safely.
+     - Text: Prepare to cross the path.
        Target: Path
   
   Shore:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160802.jpg?v=1580066644604
     Caption: >
-      TODO-- text about the shore
+      The water's edge is just ahead.
     Choices:
       - Text: Check if anyone else (any ducks, that is) is getting in.
         Target: Adjacent
@@ -79,20 +79,24 @@ Scenes:
     
     Choices:
       - Text: Kersploosh!
-        Target: Distance
+        Target: Water
   
+  Water:
+    ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160923.jpg?v=1580066669611
+    Caption: >
+      You flex your webbed feet in the cool water and push forward into the lake.
+      
+    Choices:
+      - Text: Paddle on!
+        Target: Distance
+      
   Distance:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_161233.jpg?v=1580066662199
     Caption: >
       Off in the distance you see many other birds: more ducks, some coots, and maybe, maybe a heron? Or is that a stork, you can never remember. Turtles and human children, they are nearby too.
-      
-    Choices:
-      - Text: Paddle around as the afternoon stretches on.
-        Target: Later
+      <br /><br />
+      You feel safe here.
     
-  Later:
-    ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160923.jpg?v=1580066669611
-    Caption: >
-      TODO-- later text
+
       
     Choices: [] # The end.
