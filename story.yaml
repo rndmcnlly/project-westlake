@@ -57,7 +57,7 @@ Scenes:
     Caption: >
       The water's edge is just ahead.
     Choices:
-      - Text: Check if anyone else (any ducks, that is) is getting in.
+      - Text: Check if anyone else is getting in.
         Target: Adjacent
       - Text: "Hop down to the water's edge."
         Target: Entrance
