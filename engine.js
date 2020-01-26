@@ -63,7 +63,7 @@ function setupInteraction(text) {
 }
 
 function updateDisplay() {
-  console.log("Updating display for scene:", currentScene);
+  console.log("Showing scene:", currentScene);
 
   if (persistenceCheckbox.checked) {
     sessionStorage.setItem(persistenceKey, currentScene);
@@ -124,7 +124,6 @@ function updateDisplay() {
 
       a.innerHTML = item.text;
       a.onclick = () => {
-        console.log("Moving from ", currentScene, "to", item.target);
         currentScene = item.target;
         updateDisplay();
       };
@@ -138,7 +137,7 @@ function updateDisplay() {
     a.href ="javascript:void(0);";
     a.classList.add('restartMessage')
     a.innerHTML = "The end. (Click to start story again.)";
-    a.onclick = () => {window.location.reload;
+    a.onclick = () => {window.location.reload()};
     choicesContainer.appendChild(a);
   }
 }
