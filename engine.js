@@ -14,8 +14,8 @@ function setupInteraction(text) {
   console.log('title:', title);
   console.log('initialScene:', initialScene);
   
-  /* global titleHeader */
-  titleHeader.innerText = title;
+  /* global titleContainer */
+  titleContainer.innerText = title;
   
   currentScene = initialScene;
   updateDisplay();
@@ -55,6 +55,8 @@ function updateDisplay() {
     li.appendChild(a);
     ul.appendChild(li);
   }
+  
+  choicesContainer.appendChild(ul);
 }
 
 let story;

@@ -1,15 +1,23 @@
 div {
-  margin: 1ex;
-  padding: 1ex;
-  border: thin dotted pink;
+  margin: 10px;
 }
 
 #titleContainer {
-  font-family: fantasy;
+  font-family: Georgia;
+  font-size: x-large;
+}
+
+#captionContainer {
+  font-family: Bookman;
 }
 
 #imageContainer img {
   width: 400px;
   border-radius: 10px;
+}
+
+#choicesContainer {
+  border: 1px dotted gray;
+  padding: 10px;
 }
 

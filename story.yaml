@@ -5,6 +5,17 @@ Scenes:
 
   Sand:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160720.jpg?v=1580066666074
+    Caption: >
+      My, my, little ducking. How did you get into the sand?
+      <br/><br/>
+      Across the sand, across the grass, and across the path there is small lake. <i>Can you find the way?</i>
+      
+    Choices:
+      - Text: Waddle around in the sand for a while.
+        Target: Sand
+      - Text: Cross the sand and hop up the rim.
+        Target: Grass
+
   Grass:
     ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160732.jpg?v=1580066651256
   
