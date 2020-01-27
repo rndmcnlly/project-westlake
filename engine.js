@@ -48,6 +48,7 @@ function setupInteraction(text) {
 
   /* global titleContainer */
   titleContainer.innerText = title;
+  document.title = title;
 
   if (sessionStorage.getItem(persistenceKey)) {
     currentScene = sessionStorage.getItem(persistenceKey);
