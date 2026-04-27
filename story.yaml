@@ -4,7 +4,7 @@ Start: Sand
 Scenes:
 
   Sand:
-    ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160720.jpg?v=1580066666074
+    ImageUrl: assets/IMG_20200125_160720.jpg
     Caption: >
       My, my, little ducking. Are you still playing in the sand?
       <br/><br/>
@@ -17,7 +17,7 @@ Scenes:
         Target: Grass
 
   Grass:
-    ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160732.jpg?v=1580066651256
+    ImageUrl: assets/IMG_20200125_160732.jpg
     Caption: >
       Green grass rises up past your duck knees. Is that a path up ahead? You hear children playing on the play structure nearby, but they don't seem to notice you.
     
@@ -26,7 +26,7 @@ Scenes:
         Target: Path
   
   Path:
-    ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160751.jpg?v=1580066645207
+    ImageUrl: assets/IMG_20200125_160751.jpg
     Caption: >
       Strollers pass occassionally. Ahead you can hear the quiet slosh of waves on the shore. You aren't the only one trying to use this path. They say you should always check both ways before crossing. The way looked clear, but situations can change quickly for a duck your size.
     Choices:
@@ -38,7 +38,7 @@ Scenes:
         Target: Shore
   
   Left:
-    ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_161134.jpg?v=1580066668806
+    ImageUrl: assets/IMG_20200125_161134.jpg
     Caption: Nobody this way.
     Choices:
      - Text: Prepare to cross the path.
@@ -46,14 +46,14 @@ Scenes:
        
     
   Right:
-    ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_161143.jpg?v=1580066642072
+    ImageUrl: assets/IMG_20200125_161143.jpg
     Caption: The way is clear.
     Choices:
      - Text: Prepare to cross the path.
        Target: Path
   
   Shore:
-    ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160802.jpg?v=1580066644604
+    ImageUrl: assets/IMG_20200125_160802.jpg
     Caption: >
       The water's edge is just ahead.
     Choices:
@@ -63,7 +63,7 @@ Scenes:
         Target: Entrance
     
   Adjacent:
-    ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_161210.jpg?v=1580066636673
+    ImageUrl: assets/IMG_20200125_161210.jpg
     Caption: >
       Nope, it's just you.
     Choices:
@@ -71,7 +71,7 @@ Scenes:
          Target: Shore
 
   Entrance:
-    ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160813.jpg?v=1580066631119
+    ImageUrl: assets/IMG_20200125_160813.jpg
     Caption: >
       You've been out of the water most of the day.
       The excitement of slipping back in causes you to ruffle
@@ -82,7 +82,7 @@ Scenes:
         Target: Water
   
   Water:
-    ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_160923.jpg?v=1580066669611
+    ImageUrl: assets/IMG_20200125_160923.jpg
     Caption: >
       You flex your webbed feet in the cool water and push forward into the lake.
       
@@ -91,7 +91,7 @@ Scenes:
         Target: Distance
       
   Distance:
-    ImageUrl: https://cdn.glitch.com/d567970d-e74d-4094-89ac-466e0d655de7%2FIMG_20200125_161233.jpg?v=1580066662199
+    ImageUrl: assets/IMG_20200125_161233.jpg
     Caption: >
       Off in the distance you see many other birds: more ducks, some coots, and maybe, maybe a heron? Or is that a stork, you can never remember. Turtles and human children, they are nearby too.
       <br /><br />
